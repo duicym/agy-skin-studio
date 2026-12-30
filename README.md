@@ -8,6 +8,16 @@
 
 ## 效果预览（内置预设：`jinx-shimmer`）
 
+### 实装界面效果图
+
+| Home 首页（待机静止等待 · 92% 紫晶流光环） | Chat 对话页（执行中 16 帧动画 + 涂鸦 · 68% 断点截断流光） |
+| :---: | :---: |
+| ![Home UI Showcase](./assets/demo-home.png) | ![Chat UI Showcase](./assets/demo-chat.png) |
+
+> 注：以上两张效果图直接由仓库内的真实预设资源（`bg-home.webp`、`bg-chat.webp`、`jinx-shimmer.json` 与 `powertools-custom.css`）在无头 Chrome 中按 `1440×900` 实时渲染生成。
+
+### 原始全身壁纸
+
 | 首页全身星空极光壁纸（Home） | 聊天页左侧全身 + 右侧暗紫留白（Chat） |
 | :---: | :---: |
 | ![Jinx Home Wallpaper](./presets/jinx-shimmer/theme/assets/bg-home.webp) | ![Jinx Chat Wallpaper](./presets/jinx-shimmer/theme/assets/bg-chat.webp) |
