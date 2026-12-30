@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="crystalMain" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="48%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="crystalLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="crystalRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+    <linearGradient id="haloGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="48" fill="none" stroke="url(#haloGrad)" stroke-width="2.5" stroke-dasharray="14 8" stroke-linecap="round"/>
+  <polygon points="64,18 92,50 64,110 36,50" fill="url(#crystalMain)" stroke="#1e1038" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="64,18 36,50 64,62" fill="url(#crystalLeft)"/>
+  <polygon points="64,18 92,50 64,62" fill="url(#crystalRight)" opacity="0.9"/>
+  <polygon points="36,50 64,62 64,110" fill="#7e22ce" opacity="0.72"/>
+  <polygon points="92,50 64,62 64,110" fill="#be185d" opacity="0.78"/>
+  <polygon points="64,26 52,50 64,56" fill="#ffffff" opacity="0.38"/>
+  <path d="M96,24 L99,31 L106,34 L99,37 L96,44 L93,37 L86,34 L93,31 Z" fill="#f9a8d4" stroke="#581c87" stroke-width="1"/>
+  <path d="M30,84 L32,89 L37,91 L32,93 L30,98 L28,93 L23,91 L28,89 Z" fill="#bae6fd" stroke="#1e3a8a" stroke-width="0.9"/>
+</svg>

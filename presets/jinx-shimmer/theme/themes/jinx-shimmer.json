@@ -1,0 +1,57 @@
+{
+  "id": "jinx-shimmer",
+  "label": "紫晶金克丝 · 透明暗紫",
+  "mode": "dark",
+  "seeds": {
+    "background": "#120a21",
+    "foreground": "#f2ecff",
+    "primary": "#b983ff",
+    "primaryForeground": "#130924",
+    "codeForeground": "#e3c8ff",
+    "sidebar": "#170e29cc",
+    "card": "#1e1236b8",
+    "homeGlow": "#9d5cff59",
+    "border": "#c084fc2e",
+    "cardBorder": "#d8b4fe45",
+    "link": "#cfa3ff",
+    "success": "#6ee7b7",
+    "warning": "#fcd34d",
+    "error": "#fb7185",
+    "sidebarStrong": "#150c26eb",
+    "cardStrong": "#1c1133e6",
+    "borderStrong": "#d8b4fe5c",
+    "cardBorderStrong": "#e9d5ff73"
+  },
+  "syntax": {
+    "comment": "#9c85bd",
+    "punctuation": "#c3b1de",
+    "property": "#c4b5fd",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#f472b6",
+    "constant": "#f9a8d4",
+    "number": "#f5b8ff",
+    "string": "#86efac",
+    "attrName": "#d8b4fe",
+    "builtin": "#93c5fd",
+    "operator": "#e879f9",
+    "variable": "#f3e8ff",
+    "attrValue": "#a5f3fc",
+    "keyword": "#c084fc",
+    "function": "#a78bfa",
+    "className": "#fde68a",
+    "regex": "#fca5a5"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/bg-home.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/bg-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.54
+    }
+  }
+}

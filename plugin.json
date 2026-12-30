@@ -1,0 +1,15 @@
+{
+  "name": "agy-skin-studio",
+  "displayName": "Antigravity Skin Studio · 反重力换肤工坊",
+  "version": "1.0.0",
+  "author": "duicym",
+  "description": "Design, build, validate, and install translucent Antigravity themes paired with 16-frame animated composer companions, 7-tier real-time quota weakness, and intact-arc flowing neon borders via Agy Powertools Custom CSS.",
+  "homepage": "https://github.com/duicym/agy-skin-studio",
+  "repository": "https://github.com/duicym/agy-skin-studio",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我一键安装 Jinx Shimmer 紫晶金克丝换肤预设",
+    "用 agy-skin-studio 帮我定制一套赛博蓝透明主题和右上角动效角色",
+    "校验我的 Antigravity 主题插件和 Powertools Custom CSS"
+  ]
+}

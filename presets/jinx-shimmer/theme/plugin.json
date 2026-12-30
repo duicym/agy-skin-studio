@@ -1,0 +1,7 @@
+{
+  "name": "jinx-shimmer-theme",
+  "displayName": "Jinx Shimmer · 紫晶金克丝主题",
+  "version": "1.0.0",
+  "description": "透明深紫微光（Shimmer）暗色主题，配英雄联盟金克丝全身星空首页与聊天背景，搭配 Agy Powertools 实时限额联动 16 帧逐帧动画与断点截断流光边框。",
+  "logo": "assets/logo.svg"
+}
